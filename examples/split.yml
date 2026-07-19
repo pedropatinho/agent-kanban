@@ -1,0 +1,32 @@
+subtasks:
+  - id: TASK-0001-A
+    title: Add middleware skeleton
+    priority: high
+    depends_on: []
+    affected_areas:
+      - src/auth/
+    body: |
+      ## Context
+
+      Add the middleware entry point.
+
+      ## Acceptance criteria
+
+      - [ ] Middleware module exists.
+      - [ ] Smoke test exists.
+  - id: TASK-0001-B
+    title: Add rate-limit tests
+    priority: high
+    depends_on:
+      - TASK-0001-A
+    affected_areas:
+      - tests/auth/
+    body: |
+      ## Context
+
+      Add tests for blocked login attempts.
+
+      ## Acceptance criteria
+
+      - [ ] HTTP 429 is tested.
+      - [ ] Existing auth tests still pass.
